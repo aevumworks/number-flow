@@ -24,13 +24,9 @@
 </script>
 
 <script lang="ts">
-	import {
-		type Value,
-		type Format,
-		renderInnerHTML,
-		formatToData,
-		type Props as NumberFlowProps
-	} from 'number-flow/lite'
+	import { renderInnerHTML, formatToData } from 'number-flow/lite'
+	// The declaration emitter uses Node resolution, which does not read subpath exports.
+	import type { Format, Props as NumberFlowProps, Value } from 'number-flow'
 	import type { HTMLAttributes } from 'svelte/elements'
 	import { writable } from 'svelte/store'
 	import { getGroupContext } from './group.js'
